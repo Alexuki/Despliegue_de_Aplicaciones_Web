@@ -1,0 +1,30 @@
+{
+  "name": "mi_repo",
+  "version": "1.0.0",
+  "description": "Proyecto de JavaScript que contiene una librería de funciones para realizar cálculos con precios.",
+  "main": "src/precios.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "docs": "jsdoc src -d docs/api -R README.md",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexuki/mi_repo.git"
+  },
+  "keywords": [],
+  "author": "Alejandro Martínez Corral",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Alexuki/mi_repo/issues"
+  },
+  "homepage": "https://github.com/Alexuki/mi_repo#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "jsdoc": "^4.0.5"
+  }
+}
